@@ -1,0 +1,40 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "The Nobody Deck",
+      "description": "Where decks nobody asked for are archived.",
+      "phone_number": "555-5555"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Vanilla Drift",
+      "description": "A slow, hazy groove born in a 4-track dungeon.",
+      "origin": "Texas",
+      "price": 420
+    },
+    {
+      "id": "2",
+      "name": "House Ghost",
+      "description": "Dark ambient layers with VHS static.",
+      "origin": "Oregon",
+      "price": 0.69
+    },
+    {
+      "id": "a58e",
+      "name": "dingus",
+      "description": "wingus",
+      "origin": "my house",
+      "price": 420.69
+    },
+    {
+      "id": "ea06",
+      "name": "wowowow",
+      "description": "wowowo",
+      "origin": "wowowo",
+      "price": 120
+    }
+  ]
+}
